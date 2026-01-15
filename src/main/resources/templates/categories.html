@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Choose a Category</title>
+</head>
+<body>
+
+<h1>Hi <span th:text="${name}">Student</span>, choose a subject to start your quiz.</h1>
+
+<form action="/quiz" method="get">
+    <button type="submit" name="category" value="mathematics">
+        Mathematics
+    </button>
+    <br><br>
+
+    <button type="submit" name="category" value="science">
+        Science
+    </button>
+    <br><br>
+
+    <button type="submit" name="category" value="geography">
+        Geography
+    </button>
+    <br><br>
+
+    <button type="submit" name="category" value="history">
+        History
+    </button>
+    <br><br>
+
+    <button type="submit" name="category" value="religion">
+        Religion
+    </button>
+</form>
+
+</body>
+</html>
